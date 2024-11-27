@@ -1,5 +1,5 @@
 # Table of Contents
-- Project Description
+- [Project Description](#project-description)
 - User Stories and Design Diagrams
 - Project Tasks and Timeline
 - ABET Concerns
