@@ -1,6 +1,6 @@
 # Table of Contents
 - [Abstract](#abstract)
-- [Project Description](#project-description)
+- [Project Description](https://github.com/AndrewMcCrary/Senior-Design/wiki/Project-Description)
 - [User Stories and Design Diagrams](https://github.com/AndrewMcCrary/Senior-Design/wiki/User-Stories-and-Design-Diagrams)
 - [Project Tasks and Timeline](https://github.com/AndrewMcCrary/Senior-Design/wiki/Project-Tasks)
 - [ABET Concerns](#abet-conerns)
