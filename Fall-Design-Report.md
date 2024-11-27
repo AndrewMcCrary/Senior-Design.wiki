@@ -9,6 +9,8 @@
 - [Budget](#budget)
 - [Appendix](#appendix)
 
+***
+
 # Project Description
 # User Stories and Design Diagrams
 # Project Tasks and Timeline
