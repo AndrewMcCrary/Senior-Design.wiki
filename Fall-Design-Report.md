@@ -1,4 +1,5 @@
 # Table of Contents
+- [Abstract](#abstract)
 - [Project Description](#project-description)
 - [User Stories and Design Diagrams](#user-stories-and-design-diagrams)
 - [Project Tasks and Timeline](#project-tasks-and-timeline)
@@ -11,6 +12,8 @@
 
 ***
 
+# Abstract
+
 # Project Description
 # User Stories and Design Diagrams
 # Project Tasks and Timeline
@@ -18,5 +21,10 @@
 # PPT Slideshow
 # Self-Assessment Essays
 # Professional Biography
+
+
+
 # Budget
+No expenses have been incurred as of 11/26/2024.  Cloud hosting fees may be a future expense, there are no other projected expenses.
+
 # Appendix
