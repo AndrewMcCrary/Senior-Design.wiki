@@ -13,3 +13,9 @@
 ***
 
 # Abstract
+
+This project is a trading algorithm design platform - create, backtest, and employ different stock trading algorithms. This project is intended to be purely private, no consumer facing functionality is currently planned.
+
+# Budget
+
+No costs have been incurred.  The only potential future costs are related to cloud hosting fees, and brokerage fees.  The brokerage I plan to use requires a $100/month fee for certain features, although this is not a required cost to develop an MVP/POC.  Cloud hosting costs can be deferred until the processing power/network bandwidth of my homelab is no longer sufficient.
