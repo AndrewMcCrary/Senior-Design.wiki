@@ -1,0 +1,1 @@
+This project is a trading algorithm design platform - create, backtest, and employ different stock trading algorithms.  This project is intended to be purely private, no consumer facing functionality is currently planned.
