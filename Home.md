@@ -14,7 +14,7 @@
 
 # Abstract
 
-This project is a trading algorithm design platform - create, backtest, and employ different stock trading algorithms. This project is intended to be purely private, no consumer facing functionality is currently planned.
+Project Tesseract is a trading algorithm platform designed to implement proven algorithms, and test new ones against historical data.  The platform uses parsing to execute algorithms against real-time or historical data for testing, or live trading purposes.  It aims to achieve profitability by processing granular trade data at high volumes with precise optimizations.  The application will feature multi-brokerage compatibility, significant scalability for implementing numerous algorithms in parallel, with a heavy emphasis on backtesting to ensure algorithm rigor prior to deployment.  The project will not initially be consumer facing, but this may be implemented down the road.
 
 # Budget
 
