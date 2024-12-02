@@ -6,7 +6,7 @@
 - [ABET Concerns](#abet-conerns)
 - [PPT Slideshow](#ppt-slideshow)
 - [Self-Assessment Essays](#self-assessment-essays)
-- [Professional Biography](#professional-biography)
+- [Professional Biography](https://github.com/AndrewMcCrary/Senior-Design/wiki/Professional-Biography)
 - [Budget](#budget)
 - [Appendix](#appendix)
 
