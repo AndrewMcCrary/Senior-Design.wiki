@@ -4,7 +4,7 @@
 - [User Stories and Design Diagrams](https://github.com/AndrewMcCrary/Senior-Design/wiki/User-Stories-and-Design-Diagrams)
 - [Project Tasks and Timeline](https://github.com/AndrewMcCrary/Senior-Design/wiki/Project-Tasks)
 - [ABET Concerns](https://github.com/AndrewMcCrary/Senior-Design/wiki/Constraints-Essay)
-- [PPT Slideshow](#ppt-slideshow)
+- [PPT Slideshow](https://github.com/AndrewMcCrary/Senior-Design/wiki/PPT-Slideshow)
 - [Self-Assessment Essays](https://github.com/AndrewMcCrary/Senior-Design/wiki/Self%E2%80%90Assessment-Essay)
 - [Professional Biography](https://github.com/AndrewMcCrary/Senior-Design/wiki/Professional-Biography)
 - [Budget](#budget)
