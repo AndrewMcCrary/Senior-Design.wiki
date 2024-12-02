@@ -5,7 +5,7 @@
 - [Project Tasks and Timeline](https://github.com/AndrewMcCrary/Senior-Design/wiki/Project-Tasks)
 - [ABET Concerns](#abet-conerns)
 - [PPT Slideshow](#ppt-slideshow)
-- [Self-Assessment Essays](#self-assessment-essays)
+- [Self-Assessment Essays](https://github.com/AndrewMcCrary/Senior-Design/wiki/Self%E2%80%90Assessment-Essay)
 - [Professional Biography](https://github.com/AndrewMcCrary/Senior-Design/wiki/Professional-Biography)
 - [Budget](#budget)
 - [Appendix](#appendix)
