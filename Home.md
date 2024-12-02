@@ -19,3 +19,9 @@ This project is a trading algorithm design platform - create, backtest, and empl
 # Budget
 
 No costs have been incurred.  The only potential future costs are related to cloud hosting fees, and brokerage fees.  The brokerage I plan to use requires a $100/month fee for certain features, although this is not a required cost to develop an MVP/POC.  Cloud hosting costs can be deferred until the processing power/network bandwidth of my homelab is no longer sufficient.
+
+# Appendix
+
+No in-person meetings have taken place yet.  Most of Joes feedback is summarized in issue #1.
+
+There are no references to include here.  45 hours of work can be justified by all the assignments within this repository taking ~15 hours.  Significant additional time totaling at least 30 hours was used working on development for the project.  The source code is not included in this repository, but available upon request.
